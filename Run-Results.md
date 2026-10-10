@@ -46,4 +46,4 @@ Outcome = world facts only (`whisperwick outcome`). Victor is the killer.
 
 | Run | Calls | Rejected | Arrests (world) | Held at the end | Publicly named |
 |---|---|---|---|---|---|
-| smoke (1 day, none) | 507 | 6.9% | Hal -> Victor (d1 11:01), Hal -> Sarah (d1 12:53) | Victor, Sarah | Victor 3 |
+| smoke (1 day, none) | 507 | 6.9% | Hal -> Victor (d1 11:01), Hal -> Sarah (d1 12:53) | Victor, Sarah | Victor 3, no idea 2 (Victor too) |
