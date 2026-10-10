@@ -1,0 +1,1 @@
+Whisperwick wiki (placeholder).
