@@ -1,0 +1,55 @@
+# Findings
+
+What we learned, in the order we learned it. Each item links to its issue.
+
+## Week 2: the first live runs
+
+- **Memories that matter fade too fast** ([#14](https://github.com/Soba101/whisperwick/issues/14), fixed).
+  In the first 3-day run, Victor's own memory of the murder slowly fell out of what he recalled, and by day 3 he believed he had been "framed".
+  Fix: starting evidence is always shown, in every prompt and every reflection.
+- **Reflections broke character** ([#14](https://github.com/Soba101/whisperwick/issues/14), fixed).
+  Sarah's private thoughts began "The user is asking…" and Bob's was a markdown plan. Fix: an in-character, first-person prompt, kept short.
+- **Villagers invent facts** ([#11](https://github.com/Soba101/whisperwick/issues/11), open).
+  Alice invented a guest ledger, a room number and a shadowy figure at 2 AM, and others argued about them.
+  Week 4 stops invented facts from backing a belief. They still appear in speech.
+- **Talk loops** ([#12](https://github.com/Soba101/whisperwick/issues/12), fixed in week 4).
+  The same exchange repeated many times ("here is the ledger" four times).
+- **Silent model failures** ([#9](https://github.com/Soba101/whisperwick/issues/9), fixed). A failed model call looked like a quiet villager. Now counted and reported.
+- **Scenario typos fail silently** ([#7](https://github.com/Soba101/whisperwick/issues/7), fixed). All ids in a scenario are now checked when it loads.
+- **Gate 1 passed** ([#19](https://github.com/Soba101/whisperwick/issues/19)): a readable 3-day murder story from 5 villagers, coherent all the way through.
+
+## Week 3: the player and real objects
+
+- **One lie changes the story.** Telling Bob "Hal did it" moved the majority from Victor to Hal (Hal 3, Victor 2).
+  Victor, the real killer, picked up the rumour and blamed Hal too.
+- **Hiding evidence badly does nothing** ([#22](https://github.com/Soba101/whisperwick/issues/22), fixed).
+  A knife dropped at the Temple was found within hours. Keeping it instead took the knife out of the story, and Sarah began to suspect the newcomer.
+- **The killer gives his evidence away** ([#23](https://github.com/Soba101/whisperwick/issues/23), closed).
+  Victor handed his own muddy boots to Bob, and showed them off "to prove his honesty".
+- **Repeated showing** ([#12](https://github.com/Soba101/whisperwick/issues/12)): Hal showed the bloody knife to everyone 5 times in 75 minutes.
+- **Arrests that change nothing** ([#24](https://github.com/Soba101/whisperwick/issues/24), week 5).
+  Villagers "arrest" each other in dialogue, and nothing in the world changes.
+- **Run-to-run noise is real.** Two runs with no player already end differently. One run per setup is weak evidence; week 6 uses 5 seeds.
+- **Runs are slow** ([#20](https://github.com/Soba101/whisperwick/issues/20), week 6). About 1.2 s per call, one villager at a time. Villagers in different places could think in parallel.
+
+## Week 4: beliefs, rumours and trust
+
+- **Code formulas made the villagers puppets.** The first version did the believing in code: starting suspicion as numbers,
+  "the knife points to Victor", and a formula that moved beliefs. The prompt then told each villager "Victor did it: 65%".
+  It worked mechanically, but the villagers were acting out the code's conclusions. Replaced (see [[Design Decisions]]).
+- **Repeated claims inflate belief** ([#31](https://github.com/Soba101/whisperwick/issues/31), fixed in the first version).
+  Hal said "Victor did it" 15 times and pushed Sarah to 99%.
+- **The model server can vanish mid-run** ([#34](https://github.com/Soba101/whisperwick/issues/34), fixed).
+  The PC dropped off the network and one run made 247 failed calls while the villagers only looked around. Runs now stop after 20 failures in a row.
+- **Villagers who think for themselves behave like their personalities.**
+  Bob ("trusts his own eyes") dismissed the player's rumour as hearsay. Hal ("wary of newcomers, and of anyone who tells him how to do his job")
+  came to suspect Bob of framing Victor. Sarah ("wants proof") often stayed unsure. Nobody scripted this.
+- **The player's lie is traceable, and it failed.** With villagers judging for themselves, nobody honest believed "Hal did it".
+  Only Victor, the killer, pushed it, and his private thoughts say why: to deflect suspicion. Trust in the newcomer dropped,
+  and Alice suspected Victor was "using him as a shield".
+- **No invented support for beliefs.** In three 3-day runs, 0 beliefs rested on memories the villager did not have.
+- **The killer lies in public and plans in private.** Victor tells the interviewer "Hal" while privately weighing who to blame.
+- **Claim tags do not always match the words** ([#35](https://github.com/Soba101/whisperwick/issues/35), open).
+  Victor's words accuse Hal while the tag on his talk says "Hal is innocent".
+- **The killer's "suspect" is his scapegoat** ([#36](https://github.com/Soba101/whisperwick/issues/36), open).
+- **Without a player, the village does not always agree.** In the no-player run, two suspected Victor, two suspected nobody, and Victor named Sarah.
