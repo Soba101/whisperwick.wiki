@@ -49,7 +49,20 @@ What we learned, in the order we learned it. Each item links to its issue.
   and Alice suspected Victor was "using him as a shield".
 - **No invented support for beliefs.** In three 3-day runs, 0 beliefs rested on memories the villager did not have.
 - **The killer lies in public and plans in private.** Victor tells the interviewer "Hal" while privately weighing who to blame.
-- **Claim tags do not always match the words** ([#35](https://github.com/Soba101/whisperwick/issues/35), open).
+- **Claim tags do not always match the words** ([#35](https://github.com/Soba101/whisperwick/issues/35), addressed in week 5).
   Victor's words accuse Hal while the tag on his talk says "Hal is innocent".
-- **The killer's "suspect" is his scapegoat** ([#36](https://github.com/Soba101/whisperwick/issues/36), open).
+- **The killer's "suspect" is his scapegoat** ([#36](https://github.com/Soba101/whisperwick/issues/36), partly fixed in week 5, see #44).
 - **Without a player, the village does not always agree.** In the no-player run, two suspected Victor, two suspected nobody, and Victor named Sarah.
+
+## Week 5: consequences and endings (smoke run, 1 day, no player)
+
+- **The guard arrests on his own.** With an `arrest` action and nothing telling him to use it, Hal held Victor at 11:01 on day 1,
+  after Victor's alibi fell apart in front of Alice (mud from the Town Hall fields, a knife with a merchant's seal). Victor is the killer.
+- **A wrong arrest that Hal did not mean** ([#42](https://github.com/Soba101/whisperwick/issues/42)). At 12:53 Hal arrested Sarah, alone at the Temple, while his own aim was
+  "return to the inn and lock Victor up". The action's target can only be someone in the same place, so the likely cause is the interface, not Hal.
+- **Belief about custody drifts from the world** ([#43](https://github.com/Soba101/whisperwick/issues/43)). Sarah's thoughts say she was "arrested and released". The world never released her.
+- **The killer still files his scapegoat as "suspect"** ([#44](https://github.com/Soba101/whisperwick/issues/44)), even with a separate `will_accuse`. His words say "I know I am the killer".
+- **Villagers set their own aims.** Hal: "lock Victor up", then "hold Victor until the magistrate arrives" (done). Victor: "stall and manipulate Alice to escape".
+  Sarah: "wait for evidence". No code assigned any of them.
+- More rejections with custody (6.9%, [#45](https://github.com/Soba101/whisperwick/issues/45)); an arrest before the first thought has no recorded reasoning ([#46](https://github.com/Soba101/whisperwick/issues/46));
+  the unverified tag fired too often on "you did it" ([#47](https://github.com/Soba101/whisperwick/issues/47), fixed).

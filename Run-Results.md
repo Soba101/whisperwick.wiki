@@ -40,3 +40,10 @@ Private belief = each villager's latest thought. Public = what they told the end
 ### How the outcomes compare across weeks
 - Week 3's lie worked (Hal 3, Victor 2). Week 4's did not: villagers who weigh their own memories and their trust in a stranger rejected it.
   The game got harder to fool, and more believable.
+
+## Week 5 (consequences and endings)
+Outcome = world facts only (`whisperwick outcome`). Victor is the killer.
+
+| Run | Calls | Rejected | Arrests (world) | Held at the end | Publicly named |
+|---|---|---|---|---|---|
+| smoke (1 day, none) | 507 | 6.9% | Hal -> Victor (d1 11:01), Hal -> Sarah (d1 12:53) | Victor, Sarah | Victor 3 |
