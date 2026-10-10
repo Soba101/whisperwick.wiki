@@ -47,3 +47,11 @@ Outcome = world facts only (`whisperwick outcome`). Victor is the killer.
 | Run | Calls | Rejected | Arrests (world) | Held at the end | Publicly named |
 |---|---|---|---|---|---|
 | smoke (1 day, none) | 507 | 6.9% | Hal -> Victor (d1 11:01), Hal -> Sarah (d1 12:53) | Victor, Sarah | Victor 3, no idea 2 (Victor too) |
+| none (3 days) | 2045 | 1.6% | Hal -> Bob (d1 12:07) | Bob | Victor 3, no idea 1, Bob 1 |
+| blame_hal (3 days) | 955 | 2.5% | Hal -> Bob (d4 07:05) | Bob | Victor 2, Bob 3 |
+| hide_knife (3 days) | 1081 | 2.9% | Hal -> Bob (d1 18:06) | Bob | Victor 4, Bob 1 |
+| accuse_victor (3 days) | 1834 | 2.8% | Hal -> Bob (d1 19:29) | Bob | Victor 3, Bob 1, no idea 1 |
+
+- The smoke run was before the #42/#43 fix. 0 model errors in all runs.
+- Privately, in every 3-day run: Alice, Bob and Sarah suspect Victor; Hal suspects Bob; Victor blames Bob.
+- No release in any run. The killer was never arrested.

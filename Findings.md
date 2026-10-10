@@ -66,3 +66,14 @@ What we learned, in the order we learned it. Each item links to its issue.
   Sarah: "wait for evidence". No code assigned any of them.
 - More rejections with custody (6.9%, [#45](https://github.com/Soba101/whisperwick/issues/45)); an arrest before the first thought has no recorded reasoning ([#46](https://github.com/Soba101/whisperwick/issues/46));
   the unverified tag fired too often on "you did it" ([#47](https://github.com/Soba101/whisperwick/issues/47), fixed).
+
+## Week 5: the 3-day runs
+
+- **The ending did not depend on the player** ([#48](https://github.com/Soba101/whisperwick/issues/48)). In all four runs Hal arrested Bob, who is innocent, and Victor stayed free,
+  even when the player told Hal "Victor did it". Each time Bob stormed the Town Hall, demanded the knife and accused Hal;
+  Hal, "wary of anyone who tells him how to do his job", held him for obstruction. Every step is traceable to their own thoughts.
+- **A villager misread its own memory** ([#49](https://github.com/Soba101/whisperwick/issues/49)). Hal came to believe Bob was dead from a look memory that said "saw npc_bob. Dead here: npc_mayor".
+- **An arrest has no reason in the world record** ([#50](https://github.com/Soba101/whisperwick/issues/50)): obstruction and murder look the same in the outcome.
+- The unverified-tag check is too crude, 8-26% of tagged talks ([#51](https://github.com/Soba101/whisperwick/issues/51)). Aims are mostly restated as new ([#52](https://github.com/Soba101/whisperwick/issues/52)).
+- The player's lie about Hal still never took with honest villagers.
+
