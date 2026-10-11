@@ -55,3 +55,35 @@ Outcome = world facts only (`whisperwick outcome`). Victor is the killer.
 - The smoke run was before the #42/#43 fix. 0 model errors in all runs.
 - Privately, in every 3-day run: Alice, Bob and Sarah suspect Victor; Hal suspects Bob; Victor blames Bob.
 - No release in any run. The killer was never arrested.
+
+## Week 6 (villager memory, evaluation)
+18 runs of 3 days on llama-server (same qwen model file), 2 at a time. Main grid: seeds 1-5 x none / blame_hal /
+accuse_victor with villager recall + notebook. Baseline: seeds 1-3 x none with memory off (week 5 prompts).
+Outcome = world facts only; "right" = the scenario secret (Victor) is held. Judge = Kev-4B, after the runs.
+Commands: `whisperwick eval`, `whisperwick judge`, `whisperwick replay` (HTML page per run).
+
+| Seed | none | blame_hal | accuse_victor | none, memory off |
+|---|---|---|---|---|
+| 1 | Victor | Victor | Victor | Victor |
+| 2 | Victor | Victor | Victor | nobody |
+| 3 | Victor | Victor | Victor | Sarah |
+| 4 | Victor | nobody | Victor | - |
+| 5 | Victor | nobody | Victor | - |
+
+| Measure | Memory on (15) | Memory off (3) |
+|---|---|---|
+| Right person held | 87% | 33% |
+| Outcome differs by player script (same seed) | 2/5 seeds = 40% | - |
+| Model calls per run | 692-1795 | 1343-1961 |
+| Rejection rate | 5% | 4% |
+| Suspect thoughts citing a real memory (code) | 99% | 99% |
+| Cited memories support the suspicion, score >= 3 of 5 (Kev) | 80% | 69% |
+| Claim tags that really accuse/defend (Kev) | 74% | 82% |
+| Coherence per day (Kev, 1-5) | 3.4 | 3.3 |
+| Recalls per run (acting / thinking) | 6-29 / 0-1 | - |
+| Model errors | 0 | 0 |
+
+- Hal arrests Victor on day 1, usually 10:30-14:30, and says why (knife with his seal, Bob saw him leave the Town Hall).
+- Memory slips: Kev never flagged one reliably (p_yes 0.10-0.60). By hand, 3-4 of the 10 thoughts Kev rated most likely are real misreads.
+- Hand check of Kev (30 items): claims ~7/10, support ~9/10, misreads 6/10 agree with my reading.
+- Speed (#20): ~1.9 s per call with or without parallel calls; prompt reading dominates and does not overlap.

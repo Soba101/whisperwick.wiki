@@ -77,3 +77,16 @@ What we learned, in the order we learned it. Each item links to its issue.
 - The unverified-tag check is too crude, 8-26% of tagged talks ([#51](https://github.com/Soba101/whisperwick/issues/51)). Aims are mostly restated as new ([#52](https://github.com/Soba101/whisperwick/issues/52)).
 - The player's lie about Hal still never took with honest villagers.
 
+
+## Week 6: villager memory and evaluation
+
+- **The week 5 ending is gone** ([#54](https://github.com/Soba101/whisperwick/issues/54)). Victor was held in 13 of 15 memory-on runs; Bob was held in none.
+  The memory-off baseline also changed (Victor 1, nobody 1, Sarah 1), so recall and the notebook are not the only cause.
+  Shared changes since week 5: clearer look memories (#49), arrest reasons (#50), llama-server, seeds 1-5 instead of 42. A seed-42 memory-off control run would separate them.
+- **The player changed the ending on 2 of 5 seeds** ([#55](https://github.com/Soba101/whisperwick/issues/55)), always the blame_hal lie, always to "nobody arrested". Telling Hal "Victor did it" never changed anything.
+- **Memory seems to help**: right person held 87% with memory, 33% without (only 3 baseline runs); Kev's support score is higher too (80% vs 69%).
+- **The killer confesses out loud** ([#56](https://github.com/Soba101/whisperwick/issues/56)): in 6 of 15 runs Victor repeated his private evidence ("I killed Mayor Aldric...") to Sarah, mostly after his arrest.
+- **Hal arrested Sarah for murder** in a memory-off run after she told him how to do his job ([#57](https://github.com/Soba101/whisperwick/issues/57)).
+- **Kev as judge** ([#58](https://github.com/Soba101/whisperwick/issues/58)): good on support, lenient on claim tags, blind to misreads. Its memory grew until it spilled into system RAM and hung; it runs well with KEV_PREFIX_CACHE=0, KEV_CUDA_GRAPHS=0 and expandable_segments.
+- **Parallel calls do not speed up this model** (#20, closed): Ollama refuses parallel requests for qwen35; llama-server allows them, but prompt reading does not overlap.
+- Gate 2 is Donovan's call after the demo. Inputs vs the proposed thresholds: divergence 40% (GO wants "most seeds"), valid sources 99% by code / 80% by judge (GO wants >= 95%), coherence middling (3.4 of 5).
