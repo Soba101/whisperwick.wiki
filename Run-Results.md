@@ -103,4 +103,5 @@ Bars set before the runs: ClaimGap < 16 h (Coherent), GuardStall < 6 h (Decisive
 
 - Right person held: on 5/6, off 4/6. Decisive: on 5/6, off 3/6. Coherent (runs with at least one waking day after the last arrest): on 1/5, off 3/4. Grounded: 12/12 (98-100%).
 - *-: less than one waking day after the last arrest (s3-none-off day 4 07:16, s5-none day 3 10:24), too short to judge; eval now shows '-' there.
+- Kev: claim tags right 78% / 78% (on / off), support >= 3 76% / 80%, coherence 3.4 / 3.4. No clear memory effect by the judge.
 - Calls per run 703-3358, 0 model errors. Two runs at once: ~4.2 s per call vs 1.7 s alone.
