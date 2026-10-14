@@ -88,3 +88,19 @@ Commands: `whisperwick eval`, `whisperwick judge`, `whisperwick replay` (HTML pa
 - Memory slips: Kev never flagged one reliably (p_yes 0.10-0.60). By hand, 3-4 of the 10 thoughts Kev rated most likely are real misreads.
 - Hand check of Kev (30 items): claims ~7/10, support ~9/10, misreads 6/10 agree with my reading.
 - Speed (#20): ~1.9 s per call with or without parallel calls; prompt reading dominates and does not overlap.
+
+## Week 7 control runs (none script, seeds 1-5 and 42, memory on/off, 3 days)
+Bars set before the runs: ClaimGap < 16 h (Coherent), GuardStall < 6 h (Decisive), Sourced >= 95% (Grounded). Details: [#62](https://github.com/Soba101/whisperwick/issues/62).
+
+| Seed | Memory on: held / gap / stall | Memory off: held / gap / stall |
+|---|---|---|
+| 1 | Victor / 16 / 3 | Victor / 14 / 2 |
+| 2 | Victor / 17 / 3 | Victor / 21 / 20 |
+| 3 | **Bob** / 17 / 13 | **Bob, Sarah, Alice** / 1* / 9 |
+| 4 | Victor / 22 / 2 | Victor / 10 / 1 |
+| 5 | Victor / 7 / 3 | Victor / 15 / 2 |
+| 42 | Victor / 12 / 2 | nobody / - / 47 |
+
+- Right person held: on 5/6, off 4/6. Decisive: on 5/6, off 3/6. Coherent: on 2/6, off 3 of 5 with a real window. Grounded: 12/12 (98-100%).
+- *s3-none-off's last arrest was on day 4 at 07:16, so its 1 h gap is a measure artefact, not a pass.
+- Calls per run 703-3358, 0 model errors. Two runs at once: ~4.2 s per call vs 1.7 s alone.
