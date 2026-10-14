@@ -96,11 +96,11 @@ Bars set before the runs: ClaimGap < 16 h (Coherent), GuardStall < 6 h (Decisive
 |---|---|---|
 | 1 | Victor / 16 / 3 | Victor / 14 / 2 |
 | 2 | Victor / 17 / 3 | Victor / 21 / 20 |
-| 3 | **Bob** / 17 / 13 | **Bob, Sarah, Alice** / 1* / 9 |
+| 3 | **Bob** / 17 / 13 | **Bob, Sarah, Alice** / -* / 9 |
 | 4 | Victor / 22 / 2 | Victor / 10 / 1 |
-| 5 | Victor / 7 / 3 | Victor / 15 / 2 |
+| 5 | Victor / -* / 3 | Victor / 15 / 2 |
 | 42 | Victor / 12 / 2 | nobody / - / 47 |
 
-- Right person held: on 5/6, off 4/6. Decisive: on 5/6, off 3/6. Coherent: on 2/6, off 3 of 5 with a real window. Grounded: 12/12 (98-100%).
-- *s3-none-off's last arrest was on day 4 at 07:16, so its 1 h gap is a measure artefact, not a pass.
+- Right person held: on 5/6, off 4/6. Decisive: on 5/6, off 3/6. Coherent (runs with at least one waking day after the last arrest): on 1/5, off 3/4. Grounded: 12/12 (98-100%).
+- *-: less than one waking day after the last arrest (s3-none-off day 4 07:16, s5-none day 3 10:24), too short to judge; eval now shows '-' there.
 - Calls per run 703-3358, 0 model errors. Two runs at once: ~4.2 s per call vs 1.7 s alone.
