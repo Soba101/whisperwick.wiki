@@ -99,6 +99,6 @@ What we learned, in the order we learned it. Each item links to its issue.
 
 ## Week 7: finding causes
 
-- **Every run loops after the arrest** ([#61](https://github.com/Soba101/whisperwick/issues/61)). In all 6 week 6 runs with an arrest, ~99% of talk after the arrest repeats a claim the speaker already made. Seed 42 (#60) was not special. No other signal (non-talk events, new words, talk pairs, moves) separated a loop run from the one weak no-loop run. Week 7 measures new claims per day after the arrest; the bar is at least 1.
+- **Every run loops after the arrest** ([#61](https://github.com/Soba101/whisperwick/issues/61)). In all 6 week 6 runs with an arrest, ~99% of talk after the arrest repeats a claim the speaker already made. Seed 42 (#60) was not special. Non-talk events, new words, talk pairs, moves and new claims per day did not separate loop runs. The longest waking gap with no new claim after the arrest does: 23-35 h in the three clear loops (s42-none-off, s5-none, s1-none), 9-15 h elsewhere. Week 7 bar: under 16 h.
 - **Hal stalls when nobody is arrested** (s2-none-off, s4-blame_hal, s5-blame_hal): he holds the Town Hall for about 2 days, "wait for seal identification", "I do not guess". In two of the three he never moves, and he never goes to ask whose seal it is.
 - **s3-none-off had 2 model errors** (last hour, likely the interview); Run Results said 0 for all runs.
