@@ -6,3 +6,4 @@
 - **Endings** ([#24](https://github.com/Soba101/whisperwick/issues/24)). Arrests must become real (the guard's own choice, carried out by the world). What happens if nobody ever acts?
 - **Noise.** Runs with the same setup end differently. Week 6 runs 5 seeds per player script to separate the player's effect from noise.
 - **Speed** ([#20](https://github.com/Soba101/whisperwick/issues/20)). Villagers in different places could think in parallel for about 2-3x faster runs.
+- **Detecting a post-arrest loop** ([#60](https://github.com/Soba101/whisperwick/issues/60)). Villagers keep producing events, and Hal rewords instead of repeating, so near-copy fails. Non-talk events after the last arrest help but are weak on some runs. Maybe: distinct speakers or new facts per hour. Open.

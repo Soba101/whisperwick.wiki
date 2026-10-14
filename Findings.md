@@ -82,7 +82,7 @@ What we learned, in the order we learned it. Each item links to its issue.
 
 - **The week 5 ending is gone** ([#54](https://github.com/Soba101/whisperwick/issues/54)). Victor was held in 13 of 15 memory-on runs; Bob was held in none.
   The memory-off baseline also changed (Victor 1, nobody 1, Sarah 1), so recall and the notebook are not the only cause.
-  Shared changes since week 5: clearer look memories (#49), arrest reasons (#50), llama-server, seeds 1-5 instead of 42. A seed-42 memory-off control run would separate them.
+  Shared changes since week 5: clearer look memories (#49), arrest reasons (#50), llama-server, seeds 1-5 instead of 42. The seed-42 memory-off control run is done: see #60 below.
 - **The player changed the ending on 2 of 5 seeds** ([#55](https://github.com/Soba101/whisperwick/issues/55)), always the blame_hal lie, always to "nobody arrested". Telling Hal "Victor did it" never changed anything.
 - **Memory seems to help**: right person held 87% with memory, 33% without (only 3 baseline runs); Kev's support score is higher too (80% vs 69%).
 - **The killer confesses out loud** ([#56](https://github.com/Soba101/whisperwick/issues/56)): in 6 of 15 runs Victor repeated his private evidence ("I killed Mayor Aldric...") to Sarah, mostly after his arrest.
@@ -93,3 +93,6 @@ What we learned, in the order we learned it. Each item links to its issue.
 - **Playable demo**: `whisperwick play --web` (one game per device, a secret key for shared links, live lines). Shared with friends over a Tailscale Funnel.
 - **Speed** ([#59](https://github.com/Soba101/whisperwick/issues/59)): a villager turn is ~1.4 s (~0.9 s reading the prompt). llama-server with `-b/-ub 2048` is ~14% faster; the draft model stays (it writes ~40% faster). PCIe does not matter while the model fits on the GPU. Untested options: fewer draft tokens, prompt-prefix reuse via checkpoints, an FP4 model file, an MoE model.
 - **Conversational turn-taking** (after the week 6 runs): someone spoken to answers the next minute and the speaker waits up to 5 minutes for the answer, villagers included. Timing only. Later runs are not directly comparable with the week 6 table.
+- **Seed-42 control run: Hal arrests Sarah, then the village loops** ([#60](https://github.com/Soba101/whisperwick/issues/60)). Memory off, seed 42: Hal arrests Sarah at 11:19 on day 1 and holds her. Then 604 more talk events, about 3 days of looping; Hal counts his own repeats up to "Forty-nine times".
+- **The near-copy repeat measure failed** (#60). Hal rewords and prefixes a counter, so the loop run scores lower (0.21 at 0.4) than healthy runs (0.36-0.51). Non-talk events after the last arrest work better (loop run 6 of 610; others 27-131) but are not clean: s3-none-off is low too.
+- **Evidence memory is pinned first in every prompt** ([#56](https://github.com/Soba101/whisperwick/issues/56)). Victor's talk lines with "killed": s3-none-off 9, s1-accuse_victor 10, s42-none-off 1, others 0. Plausible cause of the confessions, not proven. Donovan decides first.
