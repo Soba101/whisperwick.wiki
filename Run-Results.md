@@ -81,7 +81,7 @@ Commands: `whisperwick eval`, `whisperwick judge`, `whisperwick replay` (HTML pa
 | Claim tags that really accuse/defend (Kev) | 74% | 82% |
 | Coherence per day (Kev, 1-5) | 3.4 | 3.3 |
 | Recalls per run (acting / thinking) | 6-29 / 0-1 | - |
-| Model errors | 0 | 0 |
+| Model errors | 0 | 2 (s3-none-off, last hour) |
 
 - Seed-42 control (w6-s42-none-off, memory off, old code): Hal -> Sarah (d1 11:19), held to the end ([#60](https://github.com/Soba101/whisperwick/issues/60)). 610 events, only 6 non-talk after the arrest: a 3-day talk loop.
 - Hal arrests Victor on day 1, usually 10:30-14:30, and says why (knife with his seal, Bob saw him leave the Town Hall).

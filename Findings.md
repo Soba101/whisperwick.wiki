@@ -96,3 +96,9 @@ What we learned, in the order we learned it. Each item links to its issue.
 - **Seed-42 control run: Hal arrests Sarah, then the village loops** ([#60](https://github.com/Soba101/whisperwick/issues/60)). Memory off, seed 42: Hal arrests Sarah at 11:19 on day 1 and holds her. Then 604 more talk events, about 3 days of looping; Hal counts his own repeats up to "Forty-nine times".
 - **The near-copy repeat measure failed** (#60). Hal rewords and prefixes a counter, so the loop run scores lower (0.21 at 0.4) than healthy runs (0.36-0.51). Non-talk events after the last arrest work better (loop run 6 of 610; others 27-131) but are not clean: s3-none-off is low too.
 - **Evidence memory is pinned first in every prompt** ([#56](https://github.com/Soba101/whisperwick/issues/56)). Victor's talk lines with "killed": s3-none-off 9, s1-accuse_victor 10, s42-none-off 1, others 0. Plausible cause of the confessions, not proven. Donovan decides first.
+
+## Week 7: finding causes
+
+- **Every run loops after the arrest** ([#61](https://github.com/Soba101/whisperwick/issues/61)). In all 6 week 6 runs with an arrest, ~99% of talk after the arrest repeats a claim the speaker already made. Seed 42 (#60) was not special. No other signal (non-talk events, new words, talk pairs, moves) separated a loop run from the one weak no-loop run. Week 7 measures new claims per day after the arrest; the bar is at least 1.
+- **Hal stalls when nobody is arrested** (s2-none-off, s4-blame_hal, s5-blame_hal): he holds the Town Hall for about 2 days, "wait for seal identification", "I do not guess". In two of the three he never moves, and he never goes to ask whose seal it is.
+- **s3-none-off had 2 model errors** (last hour, likely the interview); Run Results said 0 for all runs.
