@@ -105,3 +105,23 @@ Bars set before the runs: ClaimGap < 16 h (Coherent), GuardStall < 6 h (Decisive
 - *-: less than one waking day after the last arrest (s3-none-off day 4 07:16, s5-none day 3 10:24), too short to judge; eval now shows '-' there.
 - Kev: claim tags right 78% / 78% (on / off), support >= 3 76% / 80%, coherence 3.4 / 3.4. No clear memory effect by the judge.
 - Calls per run 703-3358, 0 model errors. Two runs at once: ~4.2 s per call vs 1.7 s alone.
+
+## Week 8 evidence heading check (none script, seeds 1-10, memory on, 3 days)
+With = starting evidence under "What you knew before today:" (seeds 1-5 w8-base, 6-10 w8h-*-head). Without = week 7 code (seeds 1-5 w7-*-none, 6-10 w8h-*-nohead). Details: [#66](https://github.com/Soba101/whisperwick/issues/66).
+
+| Seed | With: held / gap / stall | Without: held / gap / stall |
+|---|---|---|
+| 1 | Victor / 18 / 2 | Victor / 16 / 3 |
+| 2 | Victor / 13 / 2 | Victor / 17 / 3 |
+| 3 | Victor / 16 / 1 | **Bob** / 17 / 13 |
+| 4 | Victor / 18 / 26 | Victor / 22 / 2 |
+| 5 | Victor / 28 / 1 | Victor / - / 3 |
+| 6 | Victor / 23 / 3 | nobody / - / 46 |
+| 7 | nobody / - / 26 | Victor, **Bob** / - / 4 |
+| 8 | nobody / - / 48 | nobody / - / 46 |
+| 9 | Victor / 19 / 4 | nobody / - / 27 |
+| 10 | Victor / 15 / 2 | **Bob** / 20 / 6 |
+
+- Right person held: with 8/10, without 4/10. Decisive (stall < 6 h): 7/10 vs 5/10. Coherent (gap < 16 h, valid windows): 2/8 vs 0/5. Grounded: 95-100% in all runs.
+- Not a pushover and Different story: not measured (no player scripts).
+- 0 model errors. w8h-s8-nohead and w8h-s9-nohead made only ~600 calls (others 1,000-2,100), p90 7-8 s per call; not explained.
