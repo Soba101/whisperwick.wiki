@@ -24,5 +24,8 @@ with `PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True`, `KEV_PREFIX_CACHE=0`, `
 ## Swap order
 Runs on llama-server, then stop llama-server, start Kev, run `scripts/judge-runs.sh PREFIX`, stop Kev, start llama-server again. Restarting llama-server kicks out web demo players.
 
+## Watching
+`scripts/watch-server.sh` checks `/health` every minute from the Mac, logs each up/down change to `data/server-watch.log` and shows a notification. It does not restart anything.
+
 ## Measuring
 Every run's sidecar records requests, tokens, latency and model errors by reason; `whisperwick eval` shows them in a Calls table.
