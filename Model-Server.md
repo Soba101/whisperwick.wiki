@@ -44,6 +44,7 @@ Both servers run as Windows scheduled tasks for user donov, from `C:\Users\donov
 | Kev hung, or crawled on the CPU | Memory grew into system RAM without the three env vars; `uv sync` put CPU PyTorch back | `kev.cmd` sets the env vars and uses Kev's own Python; check `"device": "cuda"` |
 | Prompts failed with HTTP 400 | Lone surrogate characters in model replies | Replaced in the model client (9517142) |
 | Two batches at once were slower | Prompt reading does not overlap on one GPU | Batches run one at a time |
+| Server stopped at 02:43 on 2026-10-16 and did not come back | Its task runs in a visible cmd window; closing that window ends llama-server, and a closed window does not count as a failure, so the task does not restart it | Never close the llama-server cmd window on the PC. Restart over SSH with `start-llama.ps1` |
 | An outage stopped a batch | Server down while runs kept calling | `scripts/watch-server.sh` notifies; batch scripts skip finished runs, so a rerun picks up where it stopped |
 - The PC must stay logged in as donov (tasks run only then) and never sleep (checked 2026-10-15: sleep and hibernate are off on mains power).
 - Creating or changing scheduled tasks needs Donovan.
