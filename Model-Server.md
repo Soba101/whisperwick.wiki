@@ -28,6 +28,26 @@ Both servers run as Windows scheduled tasks for user donov, from `C:\Users\donov
 - Swap: `start-kev.ps1`, `start-llama.ps1`; stop both: `stop-all.ps1`. They run only while donov is logged on.
 - Before this, servers started from an interactive session died when that session ended.
 
+## Connecting from the Mac
+- The PC is on Tailscale. The Mac logs in over SSH with a key (no password), as user `donov`.
+  The address is in the private notes, not here.
+- Swap servers with one SSH command each, for example
+  `ssh donov@<pc> "powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\donov\whisperwick-servers\start-kev.ps1"`.
+  `start-llama.ps1` and `stop-all.ps1` work the same way. Each waits until its server answers.
+- Check a server from the Mac: `curl http://<pc>:8080/health` (llama-server), `curl http://<pc>:8009/v1/models` (Kev).
+
+## Keeping it up (what went wrong before, and what stops it now)
+| Problem seen | Cause | What prevents it now |
+|---|---|---|
+| Servers died mid-batch | They were started from an interactive session; ending that session killed them | Scheduled tasks; "Whisperwick llama" restarts every minute on failure |
+| Asked the PC's own coding session to start a server; nothing happened and it did not say so | Its permission check blocks servers on 0.0.0.0, and its replies often do not reach the Mac | Start and swap over SSH with the scripts; never wait on that session's reply, watch the port instead |
+| Kev hung, or crawled on the CPU | Memory grew into system RAM without the three env vars; `uv sync` put CPU PyTorch back | `kev.cmd` sets the env vars and uses Kev's own Python; check `"device": "cuda"` |
+| Prompts failed with HTTP 400 | Lone surrogate characters in model replies | Replaced in the model client (9517142) |
+| Two batches at once were slower | Prompt reading does not overlap on one GPU | Batches run one at a time |
+| An outage stopped a batch | Server down while runs kept calling | `scripts/watch-server.sh` notifies; batch scripts skip finished runs, so a rerun picks up where it stopped |
+- The PC must stay logged in as donov (tasks run only then) and never sleep (checked 2026-10-15: sleep and hibernate are off on mains power).
+- Creating or changing scheduled tasks needs Donovan.
+
 ## Swap order
 Runs on llama-server, then stop llama-server, start Kev, run `scripts/judge-runs.sh PREFIX`, stop Kev, start llama-server again. Restarting llama-server kicks out web demo players.
 
