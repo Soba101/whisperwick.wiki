@@ -9,6 +9,7 @@ From the Ollama `lib\ollama\cuda_v13` folder, with it and its parent on PATH:
 ```
 - `-b/-ub 2048`: ~14% faster calls. The draft model stays: without it, writing is ~40% slower.
 - Tested and not helpful ([#59](https://github.com/Soba101/whisperwick/issues/59)): `--spec-draft-n-max 2` (within noise) and `--ctx-checkpoints 8 --checkpoint-min-step 256` (0 prompt tokens reused, because each prompt starts with the villager's name and belief).
+- Prompt reuse does not work on this model: qwen3.8 is a hybrid model, and this build reuses a prompt only when the exact same prompt repeats, not a shared start (0 tokens reused even with one slot per villager, [#59](https://github.com/Soba101/whisperwick/issues/59)). `LLM_SLOTS=N` in .env gives each villager its own slot, for a future model where reuse works.
 - **Run batches one at a time.** Two runs on one server are slower in total: ~4.2 s per call each vs 1.7 s alone. Prompt reading does not overlap.
 
 ## Kev (after-run judge)
