@@ -21,6 +21,13 @@ with `PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True`, `KEV_PREFIX_CACHE=0`, `
 - The venv needs the CUDA build of PyTorch (2.8.0+cu128 works on the 5090).
 - Before judging, check `/v1/models` says `"device": "cuda"`. On the CPU it is far too slow.
 
+## Scheduled tasks (since 2026-10-15)
+Both servers run as Windows scheduled tasks for user donov, from `C:\Users\donov\whisperwick-servers` (logs there too):
+- "Whisperwick llama" (`llama.cmd`, the command above): starts at logon, restarts every minute on failure, no time limit.
+- "Whisperwick Kev" (`kev.cmd`): started only by `start-kev.ps1`.
+- Swap: `start-kev.ps1`, `start-llama.ps1`; stop both: `stop-all.ps1`. They run only while donov is logged on.
+- Before this, servers started from an interactive session died when that session ended.
+
 ## Swap order
 Runs on llama-server, then stop llama-server, start Kev, run `scripts/judge-runs.sh PREFIX`, stop Kev, start llama-server again. Restarting llama-server kicks out web demo players.
 
