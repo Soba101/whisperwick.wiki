@@ -125,3 +125,10 @@ With = starting evidence under "What you knew before today:" (seeds 1-5 w8-base,
 - Right person held: with 8/10, without 4/10. Decisive (stall < 6 h): 7/10 vs 5/10. Coherent (gap < 16 h, valid windows): 2/8 vs 0/5. Grounded: 95-100% in all runs.
 - Not a pushover and Different story: not measured (no player scripts).
 - 0 model errors. w8h-s8-nohead and w8h-s9-nohead made only ~600 calls (others 1,000-2,100), p90 7-8 s per call; not explained.
+
+## Week 8 model test (none script, seed 1, memory on, 3 days)
+| Model | Requests | s per request | Rejected | Run time | Held | GuardStall / ClaimGap |
+|---|---|---|---|---|---|---|
+| qwen3.8 27B (w8-base-s1) | 1,884 | 2.34 | 6% | 60 min | Victor | 2 / 18 |
+| Qwen3.6-35B-A3B Q4_K_M (w8-moe-s1) | 2,935 | 1.03 | 30% | 43 min | **Bob** (Victor arrested, released) | 0 / 9 |
+Details: [#63](https://github.com/Soba101/whisperwick/issues/63). Kev on the heading runs: [#66](https://github.com/Soba101/whisperwick/issues/66).

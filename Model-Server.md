@@ -53,7 +53,10 @@ Both servers run as Windows scheduled tasks for user donov, from `C:\Users\donov
 Runs on llama-server, then stop llama-server, start Kev, run `scripts/judge-runs.sh PREFIX`, stop Kev, start llama-server again. Restarting llama-server kicks out web demo players.
 
 ## Watching
-`scripts/watch-server.sh` checks `/health` every minute from the Mac, logs each up/down change to `data/server-watch.log` and shows a notification. It does not restart anything.
+`scripts/watch-server.sh` checks `/health` every minute from the Mac, logs each up/down change to `data/server-watch.log` and shows a notification. Since 2026-10-16 it also restarts llama-server (over SSH, `start-llama.ps1`) after 3 minutes down, at most once per 15 minutes, and never while the Kev task is running. While `data/server-watch.pause` exists it only watches (used when another model is tested on the same port). Batch scripts wait for the server before each run (`scripts/wait-server.sh`).
+
+## Other models
+Qwen3.6-35B-A3B (Q4_K_M, 22.4 GB on the GPU) is on the PC in `D:\models\qwen3.6-35b-a3b`, with `llama-moe.cmd` to start it on port 8080 (not a scheduled task). Tested in week 8, not adopted ([#63](https://github.com/Soba101/whisperwick/issues/63)).
 
 ## Measuring
 Every run's sidecar records requests, tokens, latency and model errors by reason; `whisperwick eval` shows them in a Calls table.
