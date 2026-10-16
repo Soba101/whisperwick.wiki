@@ -141,3 +141,13 @@ Details: [#63](https://github.com/Soba101/whisperwick/issues/63). Kev on the hea
 | Qwen3.6-35B-A3B | qwen runs | 17.0% (rerun of 18.1%) | 1.16 | 9.8 |
 | Qwen3.6-35B-A3B | MoE run | 32.7% | 1.10 | 9.5 |
 Details: [#67](https://github.com/Soba101/whisperwick/issues/67).
+
+## Week 9 group turns (none script, seeds 1-5, memory on, 3 days)
+| Seed | Held (baseline) | GuardStall h (baseline) | Requests (baseline) | Run time (baseline) |
+|---|---|---|---|---|
+| 1 | **Bob** (Victor) | 20 (2) | 731 (1,884) | 23 (60) min |
+| 2 | **Bob** (Victor) | 22 (2) | 1,060 (1,378) | 32 (45) min |
+| 3 | Victor (Victor) | 5 (1) | 1,484 (1,780) | 49 (59) min |
+| 4 | nobody (Victor) | 48 (26) | 1,826 (811) | 69 (27) min |
+| 5 | Victor (Victor) | 12 (1) | 1,322 (764) | 45 (27) min |
+Details: [#68](https://github.com/Soba101/whisperwick/issues/68). Baseline: w8-base-s1..5.
