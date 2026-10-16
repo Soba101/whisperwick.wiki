@@ -36,7 +36,7 @@ handful of important characters, not crowds.
 - More players: limited by GPUs or API spend (money, not a wall).
 
 ## Recommendation
-Let Gate 2 decide between 1 and 3: Donovan plays the redesigned demo after the week 10 batch. If the one-day
+Let Gate 2 decide between 1 and 3: The user plays the redesigned demo after the week 10 batch. If the one-day
 mystery is fun, the minigame first (nearly built). If it still feels 50/50 as a game, interview practice or the agent
 test bench, because grounded, checkable, traceable villagers are what those need most. The add-on later, once one of
 those proves the brain works.
