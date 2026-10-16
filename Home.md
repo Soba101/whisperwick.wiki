@@ -12,6 +12,7 @@ and every belief stays traceable to where it came from?**
 - [[Run Results]]: the numbers from every live run.
 - [[Design Decisions]]: the choices that shaped the project, and why.
 - [[Open Questions]]: what is still unsolved.
+- [[Directions]]: how far this can go (minigame, add-on, other uses), for the Gate 2 call.
 
 ## Status (2026-10-17)
 | Week | Focus | Result |
