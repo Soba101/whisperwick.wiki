@@ -151,3 +151,10 @@ Details: [#67](https://github.com/Soba101/whisperwick/issues/67).
 | 4 | nobody (Victor) | 48 (26) | 1,826 (811) | 69 (27) min |
 | 5 | Victor (Victor) | 12 (1) | 1,322 (764) | 45 (27) min |
 Details: [#68](https://github.com/Soba101/whisperwick/issues/68). Baseline: w8-base-s1..5.
+
+## Week 9 vLLM test (4 screens of 350 turns at once vs one; same turns)
+| Server | Alone s/act | 4 at once s/act | 4 at once total | Rejected | Thoughts timed out |
+|---|---|---|---|---|---|
+| llama-server, GGUF Q4 + draft | 1.68 | 4.3 | 35 min | 3.8-6.3% | 0 |
+| vLLM v0.30.0, AWQ int4 | 2.49 | 3.3 | 42 min | 1.3-2.9% | 10-16% |
+Details: [#64](https://github.com/Soba101/whisperwick/issues/64).

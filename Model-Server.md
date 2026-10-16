@@ -65,5 +65,11 @@ Over SSH, uv needs `set UV_PYTHON_INSTALL_DIR=C:\Users\donov\whisperwick-screen\
 Use `http://127.0.0.1:8080/v1` there, never `localhost`: Windows tries IPv6 first and each call waits ~2 s.
 For another model on port 8080: `touch data/server-watch.pause` on the Mac first, start it in an SSH session that stays open, and run start-llama.ps1 and remove the pause file after.
 
+## vLLM in Docker (tested week 9, not used)
+Docker Desktop runs on WSL2 (SVM Mode must be on in the BIOS; WSL 2.7.14 from Microsoft's GitHub). Docker data: `D:\DockerData`.
+Container `ww-vllm` (stopped): `vllm/vllm-openai:v0.30.0`, model `D:\models\qwen3.8-27b-awq`, port 8080, served as `qwen3.8:27b`, `--max-num-seqs 32`.
+Start: pause file on the Mac, stop the llama task, `docker start ww-vllm` (~8 min to load). Back: `docker stop ww-vllm`, start-llama.ps1.
+`docker pull` does not work over SSH (Docker's credential helper needs the desktop login); pull at the PC. Results: [#64](https://github.com/Soba101/whisperwick/issues/64).
+
 ## Measuring
 Every run's sidecar records requests, tokens, latency and model errors by reason; `whisperwick eval` shows them in a Calls table.
