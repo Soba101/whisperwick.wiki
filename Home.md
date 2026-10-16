@@ -13,7 +13,7 @@ and every belief stays traceable to where it came from?**
 - [[Design Decisions]]: the choices that shaped the project, and why.
 - [[Open Questions]]: what is still unsolved.
 
-## Status (2026-10-16)
+## Status (2026-10-17)
 | Week | Focus | Result |
 |---|---|---|
 | 1 | Engine skeleton | Done: a seeded run replays identically |
@@ -23,7 +23,10 @@ and every belief stays traceable to where it came from?**
 | 5 | Consequences and endings | Done: the world records arrests and outcomes |
 | 6 | Evaluate + playable demo | Done: villager memory, `eval`, `judge`, terminal and web demo, `replay` page |
 | 7 | Why villagers fail | Done 2026-10-15: five checks measured ([#61](https://github.com/Soba101/whisperwick/issues/61), [#62](https://github.com/Soba101/whisperwick/issues/62)) |
-| 8 | Behaviour + speed | In progress: evidence heading check, then a faster model test |
+| 8 | Behaviour + speed | Done 2026-10-16: evidence heading kept, right person 8/10 ([#66](https://github.com/Soba101/whisperwick/issues/66)); speed items dropped |
+| 9 | Model screen + group turns | Done 2026-10-17: screen works ([#67](https://github.com/Soba101/whisperwick/issues/67)); group turns ([#68](https://github.com/Soba101/whisperwick/issues/68)) and vLLM ([#64](https://github.com/Soba101/whisperwick/issues/64)) not kept |
+| 10 | Player effect + Gate 2 | In progress: player scripts on seeds 1-5, then Donovan plays the web demo |
+| 11 | Recall search | Next ([#71](https://github.com/Soba101/whisperwick/issues/71)) |
 | later | Gate 2 | GO (front-end) / PIVOT / STOP, once the villagers work |
 
 Everything runs locally: a 27B model (qwen3.8:27b) served by llama-server on an RTX 5090. No paid APIs.
