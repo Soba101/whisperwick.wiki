@@ -132,3 +132,12 @@ With = starting evidence under "What you knew before today:" (seeds 1-5 w8-base,
 | qwen3.8 27B (w8-base-s1) | 1,884 | 2.34 | 6% | 60 min | Victor | 2 / 18 |
 | Qwen3.6-35B-A3B Q4_K_M (w8-moe-s1) | 2,935 | 1.03 | 30% | 43 min | **Bob** (Victor arrested, released) | 0 / 9 |
 Details: [#63](https://github.com/Soba101/whisperwick/issues/63). Kev on the heading runs: [#66](https://github.com/Soba101/whisperwick/issues/66).
+
+## Week 9 model screen (350 picked turns, no full run)
+| Model | Turns from | Rejected | s per call | Minutes |
+|---|---|---|---|---|
+| qwen3.8 27B | qwen runs (w8-base-s1..5) | 5.1% | 2.10 | 14.2 |
+| qwen3.8 27B | MoE run (w8-moe-s1) | 3.2% | 1.86 | 12.2 |
+| Qwen3.6-35B-A3B | qwen runs | 17.0% (rerun of 18.1%) | 1.16 | 9.8 |
+| Qwen3.6-35B-A3B | MoE run | 32.7% | 1.10 | 9.5 |
+Details: [#67](https://github.com/Soba101/whisperwick/issues/67).

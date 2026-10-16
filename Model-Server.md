@@ -58,5 +58,12 @@ Runs on llama-server, then stop llama-server, start Kev, run `scripts/judge-runs
 ## Other models
 Qwen3.6-35B-A3B (Q4_K_M, 22.4 GB on the GPU) is on the PC in `D:\models\qwen3.6-35b-a3b`, with `llama-moe.cmd` to start it on port 8080 (not a scheduled task). Tested in week 8, not adopted ([#63](https://github.com/Soba101/whisperwick/issues/63)).
 
+## Screening a model (week 9)
+`whisperwick screen run TURNS.json --out FILE` asks a model at saved turns, ~10-15 minutes ([#67](https://github.com/Soba101/whisperwick/issues/67)).
+The PC can run it itself: `C:\Users\donov\whisperwick-screen\repo` (a copy of the repo with the source runs).
+Over SSH, uv needs `set UV_PYTHON_INSTALL_DIR=C:\Users\donov\whisperwick-screen\py` (its usual Python folder cannot be read over SSH).
+Use `http://127.0.0.1:8080/v1` there, never `localhost`: Windows tries IPv6 first and each call waits ~2 s.
+For another model on port 8080: `touch data/server-watch.pause` on the Mac first, start it in an SSH session that stays open, and run start-llama.ps1 and remove the pause file after.
+
 ## Measuring
 Every run's sidecar records requests, tokens, latency and model errors by reason; `whisperwick eval` shows them in a Calls table.
