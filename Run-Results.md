@@ -158,3 +158,23 @@ Details: [#68](https://github.com/Soba101/whisperwick/issues/68). Baseline: w8-b
 | llama-server, GGUF Q4 + draft | 1.68 | 4.3 | 35 min | 3.8-6.3% | 0 |
 | vLLM v0.30.0, AWQ int4 | 2.49 | 3.3 | 42 min | 1.3-2.9% | 10-16% |
 Details: [#64](https://github.com/Soba101/whisperwick/issues/64).
+
+## Week 10 player batch (4 scripts x 5 seeds, held at the end)
+| Seed | none (w8-base) | none (w10) | hide_knife | blame_hal | accuse_victor |
+|---|---|---|---|---|---|
+| 1 | Victor | Victor | Victor | nobody | Victor |
+| 2 | Victor | Bob | Victor | nobody | Victor |
+| 3 | Victor | Victor | Victor | Victor | Victor |
+| 4 | Victor | Victor | **Bob** | Victor | Victor |
+| 5 | Victor | Victor + Sarah | Victor | Victor | Victor |
+Details: docs/week10-plan.md Results, [#80](https://github.com/Soba101/whisperwick/issues/80)-[#85](https://github.com/Soba101/whisperwick/issues/85).
+
+## Week 11 recall ranking (seeds 1-5, ranking on)
+| Seed | Held (baseline) | First arrest |
+|---|---|---|
+| 1 | **Sarah** (Victor) | day 4 06:17 |
+| 2 | Victor, **Bob**, **Sarah** (Victor) | day 2 21:56 |
+| 3 | **nobody** (Victor) | none |
+| 4 | Victor (Victor) | day 1 11:06 |
+| 5 | **Bob** (Victor) | day 1 08:33 |
+Requests 5,144 vs 6,617. Details: docs/week11-plan.md Results, [#86](https://github.com/Soba101/whisperwick/issues/86).

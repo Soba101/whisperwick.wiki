@@ -123,3 +123,16 @@ What we learned, in the order we learned it. Each item links to its issue.
 ## Week 11: recall search
 
 - **Recall misses come from ranking, not meaning** ([#72](https://github.com/Soba101/whisperwick/issues/72)). 230 recalls in 20 saved runs, each rebuilt exactly with no model (`scripts/recall_misses.py`). In 48% the villager's next thought used a memory the search had not returned: 46% shared a word but were cut by the top 5, 7% shared only meaning (knife/blade, merchant/Victor), 2% were asked for by id (`m82`, never searched). Hand read of 30: 0 meaning misses, 11 crowded. Long lines full of names and the villager's own repeated lines fill the five slots (66% of results are its own words). Meaning search (#71) would fix little; docs/week11-plan.md recommends not building it.
+- **The ranking fix makes Hal worse** ([#86](https://github.com/Soba101/whisperwick/issues/86)). Rare words weigh more, one result per exact copy, ids work (off by default). On seeds 1-5: right person held 1/5 (baseline 5/5), wrong person 3/5, Decisive 2/5, cut-off misses 39% (was 46%, bar 25%), 22% fewer requests. Same-seed noise is large (#80), but this drop is too big to be only noise. Stays off.
+
+## Week 10: does the player change the story?
+
+- **Different story: not met** ([#80](https://github.com/Soba101/whisperwick/issues/80)). Only 1 of 5 seeds (bar 3) ends differently from both `none` runs, and it's blame_hal ending with nobody arrested, as in week 6. Two `none` runs of the same seed already end differently on 3 of 5 seeds, so temperature 0.7 noise hides most of what the player does.
+- **Not a pushover: P1 and P2 met, P3 not** ([#81](https://github.com/Soba101/whisperwick/issues/81)). Wren's lie sticks in 2/10 villager-seed pairs (bar at most 2). No arrest out of 12 rests only on Wren's word. But on s4, hide_knife holds Bob where `none` held Victor.
+- **A lie becomes a villager's own sighting** ([#82](https://github.com/Soba101/whisperwick/issues/82)): Bob tells Hal "I saw the blood on your sleeve" after Wren said it.
+- **Honest villagers invent facts with no player present** ([#83](https://github.com/Soba101/whisperwick/issues/83)): a bag, a book, clean boots, patrol logs, a constable.
+- **Hal says "under arrest" with no arrest action**, then acts as if the person is held ([#84](https://github.com/Soba101/whisperwick/issues/84)).
+
+## First outside playtest (2026-10-17)
+
+- The tester never learned of the murder and spent the game on a coffee errand ([#75](https://github.com/Soba101/whisperwick/issues/75)). Alice "handed over" coffee that does not exist ([#74](https://github.com/Soba101/whisperwick/issues/74)). Silence looked like a bug ([#76](https://github.com/Soba101/whisperwick/issues/76)), Alice and Victor looped on the boots ([#77](https://github.com/Soba101/whisperwick/issues/77)), and hidden verbs looked missing ([#78](https://github.com/Soba101/whisperwick/issues/78)). Fixed in the demo: an opening line about the murder, visible silence, greyed verbs with icons. Open design questions: [#79](https://github.com/Soba101/whisperwick/issues/79).
