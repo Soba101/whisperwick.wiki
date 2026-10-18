@@ -188,3 +188,13 @@ Current main, `none`, memory on, 3 days, seeds 1-2 x 10 repeats (data/w12n-*).
 | 2 | 9 | 1 | 0 | 0 | 3.4 | 1,638 (1,049-3,019) |
 
 Runs needed per seed for two batches to agree: Right person 5, Decisive 4, Coherent more than 5, Requests more than 10. Details: docs/week12-plan.md, #90.
+
+## Week 12 B: everyday items (2026-10-19)
+Goods scenario, seeds 1-2 x 10 (data/w12g-*), against A above.
+
+| Seed | Right (A to B) | Decisive (A to B) | Median requests (A to B) |
+|---|---|---|---|
+| 1 | 2 to 3 | 3 to 3 | 1,314 to 911 |
+| 2 | 9 to 6 | 9 to 5 | 1,638 to 1,063 |
+
+Not beyond noise; seed 2 leans worse. 17 item actions in 20 runs. Hand-over talk with no give: 11 to 71. Details: #95, docs/week12-plan.md.

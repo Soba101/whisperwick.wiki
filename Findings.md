@@ -142,3 +142,8 @@ What we learned, in the order we learned it. Each item links to its issue.
 - 5 runs per seed are enough for Right person and Decisive; ClaimGap and Requests stay rough even at 10.
 - The week 11 ranking drop (#86) is bigger than same-seed noise, so it is probably real.
 - Rejections are still not logged (#45), so "not reachable" moves (#73) can't be counted.
+
+## Week 12: everyday items (#95)
+- Villagers barely use items: 17 actions in 20 runs, mostly shows. Food, mugs and the prayer book are never touched.
+- More things in the world means more talk claiming hand-overs that never happen (11 to 71 lines), the #74 problem grows.
+- Outcomes not worse beyond noise; seed 2 leans worse. Requests fall about a third.
