@@ -136,3 +136,9 @@ What we learned, in the order we learned it. Each item links to its issue.
 ## First outside playtest (2026-10-17)
 
 - The tester never learned of the murder and spent the game on a coffee errand ([#75](https://github.com/Soba101/whisperwick/issues/75)). Alice "handed over" coffee that does not exist ([#74](https://github.com/Soba101/whisperwick/issues/74)). Silence looked like a bug ([#76](https://github.com/Soba101/whisperwick/issues/76)), Alice and Victor looped on the boots ([#77](https://github.com/Soba101/whisperwick/issues/77)), and hidden verbs looked missing ([#78](https://github.com/Soba101/whisperwick/issues/78)). Fixed in the demo: an opening line about the murder, visible silence, greyed verbs with icons. Open design questions: [#79](https://github.com/Soba101/whisperwick/issues/79).
+
+## Week 12: noise (#90)
+- The seed decides more than luck: seed 2 ends right 9/10, seed 1 only 2/10 (5/10 no one held). Compare the same seeds before and after a change.
+- 5 runs per seed are enough for Right person and Decisive; ClaimGap and Requests stay rough even at 10.
+- The week 11 ranking drop (#86) is bigger than same-seed noise, so it is probably real.
+- Rejections are still not logged (#45), so "not reachable" moves (#73) can't be counted.

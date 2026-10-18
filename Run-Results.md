@@ -178,3 +178,13 @@ Details: docs/week10-plan.md Results, [#80](https://github.com/Soba101/whisperwi
 | 4 | Victor (Victor) | day 1 11:06 |
 | 5 | **Bob** (Victor) | day 1 08:33 |
 Requests 5,144 vs 6,617. Details: docs/week11-plan.md Results, [#86](https://github.com/Soba101/whisperwick/issues/86).
+
+## Week 12 A: same-seed noise (2026-10-18)
+Current main, `none`, memory on, 3 days, seeds 1-2 x 10 repeats (data/w12n-*).
+
+| Seed | Right | Wrong | Mixed | Nobody | GuardStall h median | Requests median (range) |
+|---|---:|---:|---:|---:|---:|---|
+| 1 | 2 | 1 | 2 | 5 | 31 | 1,314 (488-2,552) |
+| 2 | 9 | 1 | 0 | 0 | 3.4 | 1,638 (1,049-3,019) |
+
+Runs needed per seed for two batches to agree: Right person 5, Decisive 4, Coherent more than 5, Requests more than 10. Details: docs/week12-plan.md, #90.
