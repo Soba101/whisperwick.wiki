@@ -218,3 +218,6 @@ Seeds 1-2 x 5 at 1.0 (data/w14t-*) against week 12 A at 0.7.
 | 2 | 9/10 to 3/5 | 8/10 to 2/5 |
 
 Seed 2 worse beyond noise; one run spiralled into invented objects. Keep 0.7. Details: #104, docs/week14-plan.md.
+
+## Generated crimes (2026-10-21)
+Crimes 1-10, one run each (data/w15c-*). Right person 8/10, decisive 5/10, against the Victor benchmark 11/20 and 11/20. Accomplices never held. Details: #109, docs/week14-plan.md.
