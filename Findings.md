@@ -151,3 +151,7 @@ What we learned, in the order we learned it. Each item links to its issue.
 ## Week 13: player roles (#119)
 - Who the player is moves a seed either way: the peddler (only a public occupation and items) took seed 1 from 20% to 80% right and seed 2 from 90% to 40%.
 - Pooled over both seeds nothing changed. A role's effect must be judged over many seeds, not two.
+
+## Week 16: gestures (#122)
+- Given a gesture action, villagers gesture instead of talking; talk falls to a third and Hal stops solving the easy seed.
+- Nobody used villager-made actions in 10 runs.

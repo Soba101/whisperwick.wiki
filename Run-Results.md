@@ -221,3 +221,6 @@ Seed 2 worse beyond noise; one run spiralled into invented objects. Keep 0.7. De
 
 ## Generated crimes (2026-10-21)
 Crimes 1-10, one run each (data/w15c-*). Right person 8/10, decisive 5/10, against the Victor benchmark 11/20 and 11/20. Accomplices never held. Details: #109, docs/week14-plan.md.
+
+## Week 16: gestures and made actions (2026-10-21)
+Seeds 1-2 x 5 (data/w16b-*) against week 12 A. Talk per run 1,147 to 378 (39 gestures per run). Right: seed 1 2/10 to 2/5, seed 2 9/10 to 0/5. Nobody made an action. Details: #120, #122, docs/week16-plan.md.
