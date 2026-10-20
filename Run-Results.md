@@ -208,3 +208,13 @@ Not beyond noise; seed 2 leans worse. 17 item actions in 20 runs. Hand-over talk
 | 2 | 9/10 / 2/5 / 3/5 | 8/10 / 2/5 / 3/5 |
 
 Pooled no change (55% / 60% / 50%). Per seed the roles swing outcomes both ways, past noise on seed 2. Details: #97, #119, docs/week13-plan.md.
+
+## Week 14 E1: temperature 1.0 (2026-10-20)
+Seeds 1-2 x 5 at 1.0 (data/w14t-*) against week 12 A at 0.7.
+
+| Seed | Right (0.7 to 1.0) | Decisive (0.7 to 1.0) |
+|---|---|---|
+| 1 | 2/10 to 2/5 | 3/10 to 3/5 |
+| 2 | 9/10 to 3/5 | 8/10 to 2/5 |
+
+Seed 2 worse beyond noise; one run spiralled into invented objects. Keep 0.7. Details: #104, docs/week14-plan.md.
