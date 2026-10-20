@@ -147,3 +147,7 @@ What we learned, in the order we learned it. Each item links to its issue.
 - Villagers barely use items: 17 actions in 20 runs, mostly shows. Food, mugs and the prayer book are never touched.
 - More things in the world means more talk claiming hand-overs that never happen (11 to 71 lines), the #74 problem grows.
 - Outcomes not worse beyond noise; seed 2 leans worse. Requests fall about a third.
+
+## Week 13: player roles (#119)
+- Who the player is moves a seed either way: the peddler (only a public occupation and items) took seed 1 from 20% to 80% right and seed 2 from 90% to 40%.
+- Pooled over both seeds nothing changed. A role's effect must be judged over many seeds, not two.

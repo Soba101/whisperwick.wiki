@@ -198,3 +198,13 @@ Goods scenario, seeds 1-2 x 10 (data/w12g-*), against A above.
 | 2 | 9 to 6 | 9 to 5 | 1,638 to 1,063 |
 
 Not beyond noise; seed 2 leans worse. 17 item actions in 20 runs. Hand-over talk with no give: 11 to 71. Details: #95, docs/week12-plan.md.
+
+## Week 13: player roles (2026-10-20)
+`none` script, 3 days, 5 runs per role and seed (data/w13r-*), against week 12 A (no role).
+
+| Seed | Right: no role / peddler / partner | Decisive: no role / peddler / partner |
+|---|---|---|
+| 1 | 2/10 / 4/5 / 2/5 | 3/10 / 4/5 / 1/5 |
+| 2 | 9/10 / 2/5 / 3/5 | 8/10 / 2/5 / 3/5 |
+
+Pooled no change (55% / 60% / 50%). Per seed the roles swing outcomes both ways, past noise on seed 2. Details: #97, #119, docs/week13-plan.md.
