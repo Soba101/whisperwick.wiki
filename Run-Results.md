@@ -224,3 +224,6 @@ Crimes 1-10, one run each (data/w15c-*). Right person 8/10, decisive 5/10, again
 
 ## Week 16: gestures and made actions (2026-10-21)
 Seeds 1-2 x 5 (data/w16b-*) against week 12 A. Talk per run 1,147 to 378 (39 gestures per run). Right: seed 1 2/10 to 2/5, seed 2 9/10 to 0/5. Nobody made an action. Details: #120, #122, docs/week16-plan.md.
+
+## Week 16 confirming runs: gestures off (2026-10-22)
+Seeds 1-2 x 5 (data/w16c-*, d55cd0b) against week 12 A. Talk per run back to 1,062 (w12n 1,147). Right: seed 1 2/10 to 3/5, seed 2 9/10 to 1/5 (p = 0.017). Decisive: seed 1 3/10 to 2/5, seed 2 8/10 to 2/5. Details: #122, #126, docs/week16-plan.md.
