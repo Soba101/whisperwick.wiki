@@ -227,3 +227,6 @@ Seeds 1-2 x 5 (data/w16b-*) against week 12 A. Talk per run 1,147 to 378 (39 ges
 
 ## Week 16 confirming runs: gestures off (2026-10-22)
 Seeds 1-2 x 5 (data/w16c-*, d55cd0b) against week 12 A. Talk per run back to 1,062 (w12n 1,147). Right: seed 1 2/10 to 3/5, seed 2 9/10 to 1/5 (p = 0.017). Decisive: seed 1 3/10 to 2/5, seed 2 8/10 to 2/5. Details: #122, #126, docs/week16-plan.md.
+
+## Week 17: generated crimes with villager lives (2026-10-22)
+Crimes 1-10, one run each (data/w17c/, 92fcda0), same crimes as #109. Right person 5/10 + 1 mixed (#109: 8/10, p = 0.35), decisive 5/10 (same). Two new wrong holds, both the Mayor for Bob. Rejected 3.4% to 5.9%; Stalls unchanged. Details: #123, docs/week17-plan.md.

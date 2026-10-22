@@ -156,3 +156,6 @@ What we learned, in the order we learned it. Each item links to its issue.
 - Given a gesture action, villagers gesture instead of talking; talk falls to a third and Hal stops solving the easy seed.
 - Nobody used villager-made actions in 10 runs.
 - With gestures off, talk comes back (1,062 per run), but seed 2 stays low (right 1/5 vs 9/10 in week 12). Something else since week 12 changed seed 2 ([#126](https://github.com/Soba101/whisperwick/issues/126), open).
+
+## Week 17: villager lives (#123)
+- Giving each villager a routine, a worry and a secret did not make generated crimes easier: right person 5/10 vs 8/10 before (within noise for one run per crime). Rejections rose a little (3.4% to 5.9%). The Mayor was held twice for Bob's murders.
