@@ -160,3 +160,4 @@ What we learned, in the order we learned it. Each item links to its issue.
 ## Week 17: villager lives (#123)
 - Giving each villager a routine, a worry and a secret did not make generated crimes easier: right person 5/10 vs 8/10 before (within noise for one run per crime). Rejections rose a little (3.4% to 5.9%). The Mayor was held twice for Bob's murders.
 - Seed 2 did not break in one week: right person is 3/5, 2/5, 2/5 at the end of weeks 13-15 (week 12: 9/10). Either a slow slide since week 12 or the week 12 baseline was lucky or drifted; re-run week 12 code to tell ([#126](https://github.com/Soba101/whisperwick/issues/126), open).
+- The week 12 code still solves seed 2 today (4/5 right), so the drop is real and comes from the week 12 to week 13 stretch, not from the PC or luck. Next: bisect that range ([#126](https://github.com/Soba101/whisperwick/issues/126), open).

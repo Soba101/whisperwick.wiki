@@ -233,3 +233,6 @@ Crimes 1-10, one run each (data/w17c/, 92fcda0), same crimes as #109. Right pers
 
 ## Seed 2 hunt (2026-10-23)
 Seed 2 x 5 at the end of weeks 13, 14, 15 (data/s2h/): right 3/5, 2/5, 2/5 against 9/10 in week 12 and 1/5 in w16c. Pooled weeks 13-15: 7/15 (p = 0.04). No single week breaks seed 2. Talk and rejections are normal. Next: week 12 code again, seed 2 x 5. Details: #126.
+
+## Week 12 code rechecked on seed 2 (2026-10-23)
+Week 12 code (870823d) again, seed 2 x 5 (data/w12k/): right 4/5 (earlier 9/10). So no drift and the baseline was not luck. Weeks 13-15 are 7/15 (p = 0.05). The change is somewhere between week 12 and week 13 (870823d..03eb04f). Details: #126.
