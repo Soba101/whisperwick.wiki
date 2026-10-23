@@ -230,3 +230,6 @@ Seeds 1-2 x 5 (data/w16c-*, d55cd0b) against week 12 A. Talk per run back to 1,0
 
 ## Week 17: generated crimes with villager lives (2026-10-22)
 Crimes 1-10, one run each (data/w17c/, 92fcda0), same crimes as #109. Right person 5/10 + 1 mixed (#109: 8/10, p = 0.35), decisive 5/10 (same). Two new wrong holds, both the Mayor for Bob. Rejected 3.4% to 5.9%; Stalls unchanged. Details: #123, docs/week17-plan.md.
+
+## Seed 2 hunt (2026-10-23)
+Seed 2 x 5 at the end of weeks 13, 14, 15 (data/s2h/): right 3/5, 2/5, 2/5 against 9/10 in week 12 and 1/5 in w16c. Pooled weeks 13-15: 7/15 (p = 0.04). No single week breaks seed 2. Talk and rejections are normal. Next: week 12 code again, seed 2 x 5. Details: #126.
