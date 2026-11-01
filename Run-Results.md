@@ -236,3 +236,30 @@ Seed 2 x 5 at the end of weeks 13, 14, 15 (data/s2h/): right 3/5, 2/5, 2/5 again
 
 ## Week 12 code rechecked on seed 2 (2026-10-23)
 Week 12 code (870823d) again, seed 2 x 5 (data/w12k/): right 4/5 (earlier 9/10). So no drift and the baseline was not luck. Weeks 13-15 are 7/15 (p = 0.05). The change is somewhere between week 12 and week 13 (870823d..03eb04f). Details: #126.
+
+## Seed 2 bisect: steps 2–4, paused (recorded 2026-11-01, #126)
+
+Victor benchmark, seed 2, `none`, memory on, up to 3 days. Saved event logs confirm:
+
+| Code / batch | Hal holds, runs 1–5 | Right |
+|---|---|---|
+| `6bf30d5`, full runs (`data/bis6bf/`) | nobody, Victor, nobody, Victor, nobody | 2/5 |
+| `ceb8d2a`, full runs (`data/bisceb/`) | Victor, nobody, Victor, Victor, nobody | 3/5 |
+| `6bf30d5` + early-stop port (`data/bis6bfs/`) | nobody, nobody, Victor, nobody, Bob | 1/5 |
+
+Pooled `6bf30d5`: **3/10 right**, 1 wrong hold, 6 nobody. No release events occur in these 15 saved runs.
+
+Two-sided Fisher exact tests, recomputed from the counts:
+
+| Comparison against `6bf30d5` (3/10) | Right | p |
+|---|---:|---:|
+| Week 12 (`870823d`, earlier + recheck) | 13/15 | 0.00895 |
+| `ceb8d2a` alone | 3/5 | 0.32867 |
+| Weeks 13–15 | 7/15 | 0.67846 |
+| Week 12 pooled with `ceb8d2a` | 16/20 | 0.01469 |
+
+`870823d..ceb8d2a` changes only documentation and a batch script, so the last comparison pools matching engine code. The low result is present at `6bf30d5`; the responsible change remains unidentified. Five runs at `ceb8d2a` cannot separate it from either side. These repeated exploratory comparisons do not establish causation or rule out setup drift.
+
+Early stop: `--stop-on-arrest` was ported onto the old checkout. Run 3 stopped after 193 elapsed minutes with Victor held; run 5 stopped after 3,338 minutes with Bob held. The other three ran all 4,320 minutes. Correction to the earlier chat: **two** runs stopped early, including a wrong arrest. This saved 5,109 simulated minutes (23.7% of that batch's full horizon), not a measured wall-time saving. Stopped runs measure custody at the first arrest and cannot measure later releases or ClaimGap; pooling with full-run outcomes carries that limit.
+
+**Paused by Donovan.** No further batches are authorized to start. The PC has been shut down by Donovan; leave `data/server-watch.pause` in place. Issue #126 remains open. Possible next experiment, only after resuming: more runs at `ceb8d2a`, with a consistent stopping rule and the server setup recorded. No engine fix was made.
