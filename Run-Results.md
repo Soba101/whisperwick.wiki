@@ -294,3 +294,23 @@ Pooled by engine code (right person = Victor held):
 **Not measured:** Hal's own prompt length and his rejected intents (the agent log keeps only recalls), and the model server's settings per run.
 
 **Next, if batches resume:** stop the bisect. Record the server setup with each run. Treat seed 2 as about 50-60% right for any code, and judge future changes against that pooled rate with at least 10 runs per arm.
+
+## Small model screens and games (2026-11-10 to 11-12, #129)
+
+Screen: 350 saved turns, new form. Games: none script, Victor benchmark, memory on, 3 days, seeds 1-2.
+
+| Model | Where | Screen rejected | Mean call | Games right | Hal holds | Rejected in games |
+|---|---|---:|---:|---|---|---|
+| Qwen 3.8 27B (current) | 5090 | 2.9% | 2.2 s | see week 8 / seed 2 | | |
+| Qwen3.5-4B Q8 | 5090 | 3.3% | 1.4 s | 0/2 | Sarah, nobody | 14%, 8% |
+| Gemma 4 E4B QAT | Dell / 5090 | 3.9% | 4.6 s (Dell) | 0/2 | nobody, nobody | 10%, 3% |
+| Gemma 4 12B QAT | Dell / 5090 | 2.3% | 29.6 s (Dell) | 0/2 | nobody, nobody | 0%, 2% |
+| Granite 4.2 8B Q4_K_M | Dell / 5090 | 4.5% | 13.7 s (Dell) | 0/2 | nobody, nobody | 23%, 29% |
+| Ministral 3 8B Q4_K_M | Dell / 5090 | 2.3% | 18.9 s (Dell) | 0/2 | Alice, Alice | 2%, 2% |
+| Qwen3.5 9B Q4_K_M | Dell | 9.0% | 9.3 s | not run | | |
+| qwen3:4b-instruct-2507 Q4 | Dell | 20.2% | 4.0 s | not run | | |
+| Qwen3.6-35B-A3B MoE Q4 | 5090 | 15.5% | 1.3 s | not run | | |
+
+- Dell runs use Ollama (one call at a time, 16k context). 5090 games use llama-server with the same Ollama files.
+- Recalls in games: Gemma 0, Granite 5-8, Ministral 46-47 per run.
+- 8 h of PC time were lost on 11-12 (a start script shared a locked log file; the wait had no limit). Fixed in d8e08f8: alert after 10 min, give up after 60.
