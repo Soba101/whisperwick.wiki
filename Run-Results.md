@@ -314,3 +314,6 @@ Screen: 350 saved turns, new form. Games: none script, Victor benchmark, memory 
 - Dell runs use Ollama (one call at a time, 16k context). 5090 games use llama-server with the same Ollama files.
 - Recalls in games: Gemma 0, Granite 5-8, Ministral 46-47 per run.
 - 8 h of PC time were lost on 11-12 (a start script shared a locked log file; the wait had no limit). Fixed in d8e08f8: alert after 10 min, give up after 60.
+
+## Uncensored 27B (2026-11-14, #131)
+Abliterated Qwen3.8-27B Q4_K, Victor benchmark, seeds 1-2 x 5 (data/wunc/). Right: seed 1 4/5, seed 2 1/5 (1 wrong, Bob). Against the normal 27B: p = 0.58 / 0.17, no difference shown. Victor blames Hal and Alice instead of Bob, defends himself less, never truly confesses. Not adopted.
